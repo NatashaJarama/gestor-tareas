@@ -1,0 +1,3 @@
+Notas del proyecto
+- Cada tarea tiene titulo y estado.
+- Estados posibles: Pendiente, En proceso, Terminada.
